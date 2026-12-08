@@ -40,8 +40,8 @@
   --zf-blue: #1a73e8;
   --zf-blue-deep: #0b57d0;
   --zf-tonal: #d3e3fd;
-  --zf-glass: rgba(255, 255, 255, 0.6);
-  --zf-glass-strong: rgba(255, 255, 255, 0.78);
+  --zf-glass: rgba(255, 255, 255, 0.88);
+  --zf-glass-strong: rgba(255, 255, 255, 0.95);
   --zf-glass-border: rgba(255, 255, 255, 0.8);
   --zf-glass-shadow: 0 8px 32px rgba(26, 115, 232, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
@@ -64,7 +64,7 @@ h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
 header-component {
   -webkit-backdrop-filter: blur(18px) saturate(170%);
   backdrop-filter: blur(18px) saturate(170%);
-  background-color: rgba(255, 255, 255, 0.62) !important;
+  background-color: rgba(255, 255, 255, 0.9) !important;
   border-bottom: 1px solid var(--zf-glass-border);
 }
 
@@ -163,9 +163,9 @@ dialog.theme-drawer__dialog {
   text-decoration: none;
   overflow-wrap: anywhere;
 }
-.zf-nav ul.menu-drawer__menu--childlist > li:nth-child(4n + 2) .menu-drawer__menu-item--child { background: rgba(211, 227, 253, 0.75); }
-.zf-nav ul.menu-drawer__menu--childlist > li:nth-child(4n + 3) .menu-drawer__menu-item--child { background: rgba(230, 220, 255, 0.75); }
-.zf-nav ul.menu-drawer__menu--childlist > li:nth-child(4n + 4) .menu-drawer__menu-item--child { background: rgba(205, 238, 255, 0.75); }
+.zf-nav ul.menu-drawer__menu--childlist > li:nth-child(4n + 2) .menu-drawer__menu-item--child { background: rgba(211, 227, 253, 0.95); }
+.zf-nav ul.menu-drawer__menu--childlist > li:nth-child(4n + 3) .menu-drawer__menu-item--child { background: rgba(230, 220, 255, 0.95); }
+.zf-nav ul.menu-drawer__menu--childlist > li:nth-child(4n + 4) .menu-drawer__menu-item--child { background: rgba(205, 238, 255, 0.95); }
 .zf-nav ul.menu-drawer__menu--childlist > li.zf-all .menu-drawer__menu-item--child {
   background: var(--zf-blue);
   border-color: var(--zf-blue);

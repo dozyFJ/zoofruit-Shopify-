@@ -49,8 +49,8 @@
             "padding-block-end": 32,
             "padding-inline-start": 32,
             "padding-inline-end": 32,
-            "background_color": "#FFFFFF99",
-            "border_color": "#FFFFFFCC"
+            "background_color": "#FFFFFFE0",
+            "border_color": "#FFFFFFF2"
           },
           "blocks": {
             "group_icon": {
