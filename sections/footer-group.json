@@ -50,7 +50,7 @@
             "padding-inline-start": 32,
             "padding-inline-end": 32,
             "background_color": "#FFD400",
-            "border_color": "#2F5BFF"
+            "border_color": "#111111"
           },
           "blocks": {
             "group_icon": {
@@ -88,7 +88,7 @@
                 "padding-block-end": 24,
                 "padding-inline-start": 24,
                 "padding-inline-end": 24,
-                "background_color": "#2F5BFF"
+                "background_color": "#111111"
               },
               "blocks": {
                 "icon_mail": {
@@ -96,7 +96,7 @@
                   "settings": {
                     "icon": "chat_bubble",
                     "width": 48,
-                    "icon_color": "#FFFFFF"
+                    "icon_color": "#FFD400"
                   },
                   "blocks": {}
                 }
@@ -207,12 +207,12 @@
                     "border_width": 3,
                     "border_radius": 0,
                     "input_background_color": "#FFFFFF",
-                    "input_border_color": "#2F5BFF",
+                    "input_border_color": "#111111",
                     "input_type_preset": "paragraph",
                     "style_class": "button-custom",
-                    "custom_button_background": "#2F5BFF",
-                    "custom_button_text": "#FFFFFF",
-                    "custom_button_border": "#2F5BFF",
+                    "custom_button_background": "#111111",
+                    "custom_button_text": "#FFD400",
+                    "custom_button_border": "#111111",
                     "display_type": "text",
                     "label": "Sign up",
                     "integrated_button": false,
