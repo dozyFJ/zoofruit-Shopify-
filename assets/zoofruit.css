@@ -342,3 +342,47 @@ header-component .header-actions__action {
   color: #1B1B1F !important;
 }
 header-component svg { color: inherit; }
+
+/* ---------- Mobile header: account (left) · store title (center) · cart (right) ---------- */
+@media screen and (max-width: 749px) {
+  /* Burger and search live in the bottom dock now. The burger stays in the DOM (visually hidden) so the dock can open the menu drawer. */
+  header-component .header-drawer {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    overflow: hidden !important;
+    clip-path: inset(50%) !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+  header-component .search-action,
+  header-component .header__column--right > localization-form-component,
+  header-component .header__column--right .localization-selector,
+  header-component .header__row .dropdown-localization {
+    display: none !important;
+  }
+
+  /* Let account and cart sit in separate grid cells */
+  header-component header-actions {
+    display: contents !important;
+  }
+  header-component header-actions .account-button {
+    grid-area: leftA !important;
+    justify-self: start;
+  }
+  header-component header-actions > :not(.account-button) {
+    grid-area: rightB !important;
+    justify-self: end;
+  }
+
+  /* Centered store title */
+  header-component .header-logo {
+    grid-area: center !important;
+    justify-self: center;
+    text-align: center;
+    font-family: 'Outfit', var(--font-heading--family), sans-serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: -0.01em;
+  }
+}
