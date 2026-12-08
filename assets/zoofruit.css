@@ -64,3 +64,105 @@ h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
   transform: translate(4px, 4px);
   box-shadow: 0 0 0 #111111;
 }
+
+/* ---------- Mobile menu: pills + tile grid (see zoofruit-nav.js) ---------- */
+.zf-nav .zf-pills {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 72px 16px 12px;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--color-background, #f7f6f2);
+  scrollbar-width: none;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+}
+
+.zf-nav .zf-pills::-webkit-scrollbar {
+  display: none;
+}
+
+.zf-nav .zf-pill {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  padding: 10px 16px;
+  border: 3px solid #111111;
+  border-radius: 0;
+  background: #ffffff;
+  color: #111111;
+  font-family: var(--font-body--family);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.zf-nav .zf-pill.is-active {
+  background: #111111;
+  color: #ffd400;
+}
+
+/* Only the selected group is visible; its own heading is replaced by the pill. */
+.zf-nav ul.menu-drawer__menu > li:not(.zf-active) {
+  display: none;
+}
+
+.zf-nav .menu-drawer__menu-item--mainlist {
+  display: none;
+}
+
+.zf-nav ul.menu-drawer__menu--childlist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 8px 16px 24px;
+  margin: 0;
+  list-style: none;
+}
+
+.zf-nav ul.menu-drawer__menu--childlist > li {
+  margin: 0;
+  padding: 0;
+}
+
+.zf-nav ul.menu-drawer__menu--childlist .menu-drawer__menu-item--child {
+  display: flex;
+  align-items: flex-end;
+  box-sizing: border-box;
+  min-height: 96px;
+  padding: 12px;
+  border: 3px solid #111111;
+  border-radius: 0;
+  background: #ffffff;
+  color: #111111;
+  font-family: var(--font-body--family);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 #111111;
+  overflow-wrap: anywhere;
+}
+
+.zf-nav ul.menu-drawer__menu--childlist > li:nth-child(6n + 2) .menu-drawer__menu-item--child { background: #ffd400; }
+.zf-nav ul.menu-drawer__menu--childlist > li:nth-child(6n + 3) .menu-drawer__menu-item--child { background: #2f5bff; color: #ffffff; }
+.zf-nav ul.menu-drawer__menu--childlist > li:nth-child(6n + 4) .menu-drawer__menu-item--child { background: #00c46a; }
+.zf-nav ul.menu-drawer__menu--childlist > li:nth-child(6n + 5) .menu-drawer__menu-item--child { background: #ff8a00; }
+.zf-nav ul.menu-drawer__menu--childlist > li:nth-child(6n + 6) .menu-drawer__menu-item--child { background: #ff3b30; color: #ffffff; }
+
+.zf-nav ul.menu-drawer__menu--childlist > li.zf-all .menu-drawer__menu-item--child {
+  background: #111111;
+  color: #ffd400;
+}
+
+.zf-nav ul.menu-drawer__menu--childlist .menu-drawer__menu-item--child:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #111111;
+}
