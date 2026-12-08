@@ -71,7 +71,7 @@
                 "label": "Sale",
                 "link": "shopify://collections/sale",
                 "style_class": "button-custom",
-                "custom_button_background": "rgba(0,0,0,0)",
+                "custom_button_background": "rgba(0, 0, 0, 0)",
                 "custom_button_text": "#FFFFFF",
                 "custom_button_border": "#FFFFFF"
               }
