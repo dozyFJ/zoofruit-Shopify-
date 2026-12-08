@@ -12,44 +12,44 @@
     "hero": {
       "type": "section",
       "blocks": {
-        "eyebrow": {
+        "tag": {
           "type": "text",
           "settings": {
-            "text": "<p>Zoofruit Pet Store</p>",
+            "text": "<p>ZOOFRUIT / PET SUPPLY</p>",
             "type_preset": "h6",
-            "alignment": "center",
+            "alignment": "left",
             "width": "fit-content",
             "max_width": "normal",
-            "text_color": "#FFFFFF"
+            "text_color": "#111111"
           }
         },
         "title": {
           "type": "text",
           "settings": {
-            "text": "<h1>Everything your pet needs in one place</h1>",
+            "text": "<h1>EVERYTHING YOUR PET NEEDS. NO FLUFF.</h1>",
             "type_preset": "h1",
-            "alignment": "center",
+            "alignment": "left",
             "width": "fit-content",
             "max_width": "narrow",
-            "text_color": "#FFFFFF"
+            "text_color": "#111111"
           }
         },
         "sub": {
           "type": "text",
           "settings": {
-            "text": "<p>Food, treats, beds, toys and accessories for dogs, cats, birds, fish and small pets.</p>",
+            "text": "<p>Food, toys, beds and gear for dogs, cats, birds, fish and small pets.</p>",
             "type_preset": "rte",
-            "alignment": "center",
+            "alignment": "left",
             "width": "fit-content",
             "max_width": "narrow",
-            "text_color": "#FFFFFF"
+            "text_color": "#111111"
           }
         },
         "buttons": {
           "type": "group",
           "settings": {
             "content_direction": "row",
-            "horizontal_alignment": "center",
+            "horizontal_alignment": "flex-start",
             "gap": 12,
             "width": "fit-content"
           },
@@ -57,23 +57,23 @@
             "b1": {
               "type": "button",
               "settings": {
-                "label": "Shop all",
+                "label": "SHOP ALL",
                 "link": "shopify://collections/all",
                 "style_class": "button-custom",
-                "custom_button_background": "#FFFFFF",
-                "custom_button_text": "#1A73E8",
-                "custom_button_border": "#FFFFFF"
+                "custom_button_background": "#111111",
+                "custom_button_text": "#FFD400",
+                "custom_button_border": "#111111"
               }
             },
             "b2": {
               "type": "button",
               "settings": {
-                "label": "Sale",
+                "label": "SALE",
                 "link": "shopify://collections/sale",
                 "style_class": "button-custom",
-                "custom_button_background": "rgba(0, 0, 0, 0)",
-                "custom_button_text": "#FFFFFF",
-                "custom_button_border": "#FFFFFF"
+                "custom_button_background": "#FFFFFF",
+                "custom_button_text": "#111111",
+                "custom_button_border": "#111111"
               }
             }
           },
@@ -84,32 +84,36 @@
         }
       },
       "block_order": [
-        "eyebrow",
+        "tag",
         "title",
         "sub",
         "buttons"
       ],
       "settings": {
         "content_direction": "column",
-        "horizontal_alignment_flex_direction_column": "center",
+        "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "center",
         "gap": 20,
         "section_width": "full-width",
         "section_height": "large",
-        "background_color": "#1A73E8",
-        "padding-block-start": 48,
-        "padding-block-end": 48
+        "background_color": "#FFD400",
+        "border": "solid",
+        "border_width": 4,
+        "border_color": "#111111",
+        "border_radius": 0,
+        "padding-block-start": 56,
+        "padding-block-end": 56
       }
     },
     "categories": {
       "type": "section",
       "blocks": {
-        "title": {
+        "t": {
           "type": "text",
           "settings": {
-            "text": "<h2>Shop by pet</h2>",
+            "text": "<h2>SHOP BY PET</h2>",
             "type_preset": "h2",
-            "alignment": "center",
+            "alignment": "left",
             "width": "100%",
             "max_width": "normal"
           }
@@ -119,8 +123,8 @@
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": false,
-            "horizontal_alignment": "center",
-            "gap": 16,
+            "horizontal_alignment": "flex-start",
+            "gap": 12,
             "width": "fill"
           },
           "blocks": {
@@ -129,41 +133,44 @@
               "settings": {
                 "link": "shopify://collections/dogs",
                 "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
                 "gap": 8,
                 "width": "fill",
-                "background_color": "#E8F0FE",
-                "border_radius": 28,
-                "padding-block-start": 24,
-                "padding-block-end": 24,
-                "padding-inline-start": 12,
-                "padding-inline-end": 12
+                "background_color": "#FFD400",
+                "border": "solid",
+                "border_width": 3,
+                "border_color": "#111111",
+                "border_radius": 0,
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 16,
+                "padding-inline-end": 16
               },
               "blocks": {
-                "emoji": {
+                "e": {
                   "type": "text",
                   "settings": {
                     "text": "<p style=\"font-size:3rem;line-height:1\">🐶</p>",
                     "type_preset": "rte",
-                    "alignment": "center",
+                    "alignment": "left",
                     "width": "100%",
                     "max_width": "normal"
                   }
                 },
-                "name": {
+                "n": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>Dogs</strong></p>",
-                    "type_preset": "paragraph",
-                    "alignment": "center",
+                    "text": "<p><strong>DOGS</strong></p>",
+                    "type_preset": "h5",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#111111"
                   }
                 }
               },
               "block_order": [
-                "emoji",
-                "name"
+                "e",
+                "n"
               ]
             },
             "cat_cats": {
@@ -171,41 +178,44 @@
               "settings": {
                 "link": "shopify://collections/cats",
                 "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
                 "gap": 8,
                 "width": "fill",
-                "background_color": "#E8F0FE",
-                "border_radius": 28,
-                "padding-block-start": 24,
-                "padding-block-end": 24,
-                "padding-inline-start": 12,
-                "padding-inline-end": 12
+                "background_color": "#FF3B30",
+                "border": "solid",
+                "border_width": 3,
+                "border_color": "#111111",
+                "border_radius": 0,
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 16,
+                "padding-inline-end": 16
               },
               "blocks": {
-                "emoji": {
+                "e": {
                   "type": "text",
                   "settings": {
                     "text": "<p style=\"font-size:3rem;line-height:1\">🐱</p>",
                     "type_preset": "rte",
-                    "alignment": "center",
+                    "alignment": "left",
                     "width": "100%",
                     "max_width": "normal"
                   }
                 },
-                "name": {
+                "n": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>Cats</strong></p>",
-                    "type_preset": "paragraph",
-                    "alignment": "center",
+                    "text": "<p><strong>CATS</strong></p>",
+                    "type_preset": "h5",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#FFFFFF"
                   }
                 }
               },
               "block_order": [
-                "emoji",
-                "name"
+                "e",
+                "n"
               ]
             },
             "cat_birds": {
@@ -213,41 +223,44 @@
               "settings": {
                 "link": "shopify://collections/birds",
                 "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
                 "gap": 8,
                 "width": "fill",
-                "background_color": "#E8F0FE",
-                "border_radius": 28,
-                "padding-block-start": 24,
-                "padding-block-end": 24,
-                "padding-inline-start": 12,
-                "padding-inline-end": 12
+                "background_color": "#2F5BFF",
+                "border": "solid",
+                "border_width": 3,
+                "border_color": "#111111",
+                "border_radius": 0,
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 16,
+                "padding-inline-end": 16
               },
               "blocks": {
-                "emoji": {
+                "e": {
                   "type": "text",
                   "settings": {
                     "text": "<p style=\"font-size:3rem;line-height:1\">🐦</p>",
                     "type_preset": "rte",
-                    "alignment": "center",
+                    "alignment": "left",
                     "width": "100%",
                     "max_width": "normal"
                   }
                 },
-                "name": {
+                "n": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>Birds</strong></p>",
-                    "type_preset": "paragraph",
-                    "alignment": "center",
+                    "text": "<p><strong>BIRDS</strong></p>",
+                    "type_preset": "h5",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#FFFFFF"
                   }
                 }
               },
               "block_order": [
-                "emoji",
-                "name"
+                "e",
+                "n"
               ]
             },
             "cat_fish": {
@@ -255,41 +268,44 @@
               "settings": {
                 "link": "shopify://collections/fish",
                 "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
                 "gap": 8,
                 "width": "fill",
-                "background_color": "#E8F0FE",
-                "border_radius": 28,
-                "padding-block-start": 24,
-                "padding-block-end": 24,
-                "padding-inline-start": 12,
-                "padding-inline-end": 12
+                "background_color": "#00C46A",
+                "border": "solid",
+                "border_width": 3,
+                "border_color": "#111111",
+                "border_radius": 0,
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 16,
+                "padding-inline-end": 16
               },
               "blocks": {
-                "emoji": {
+                "e": {
                   "type": "text",
                   "settings": {
                     "text": "<p style=\"font-size:3rem;line-height:1\">🐠</p>",
                     "type_preset": "rte",
-                    "alignment": "center",
+                    "alignment": "left",
                     "width": "100%",
                     "max_width": "normal"
                   }
                 },
-                "name": {
+                "n": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>Fish & Aquarium</strong></p>",
-                    "type_preset": "paragraph",
-                    "alignment": "center",
+                    "text": "<p><strong>FISH</strong></p>",
+                    "type_preset": "h5",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#111111"
                   }
                 }
               },
               "block_order": [
-                "emoji",
-                "name"
+                "e",
+                "n"
               ]
             },
             "cat_rodents": {
@@ -297,41 +313,44 @@
               "settings": {
                 "link": "shopify://collections/rodents",
                 "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
                 "gap": 8,
                 "width": "fill",
-                "background_color": "#E8F0FE",
-                "border_radius": 28,
-                "padding-block-start": 24,
-                "padding-block-end": 24,
-                "padding-inline-start": 12,
-                "padding-inline-end": 12
+                "background_color": "#FF8A00",
+                "border": "solid",
+                "border_width": 3,
+                "border_color": "#111111",
+                "border_radius": 0,
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 16,
+                "padding-inline-end": 16
               },
               "blocks": {
-                "emoji": {
+                "e": {
                   "type": "text",
                   "settings": {
                     "text": "<p style=\"font-size:3rem;line-height:1\">🐹</p>",
                     "type_preset": "rte",
-                    "alignment": "center",
+                    "alignment": "left",
                     "width": "100%",
                     "max_width": "normal"
                   }
                 },
-                "name": {
+                "n": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>Small Pets</strong></p>",
-                    "type_preset": "paragraph",
-                    "alignment": "center",
+                    "text": "<p><strong>SMALL PETS</strong></p>",
+                    "type_preset": "h5",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#111111"
                   }
                 }
               },
               "block_order": [
-                "emoji",
-                "name"
+                "e",
+                "n"
               ]
             },
             "cat_reptiles": {
@@ -339,41 +358,44 @@
               "settings": {
                 "link": "shopify://collections/reptiles",
                 "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
                 "gap": 8,
                 "width": "fill",
-                "background_color": "#E8F0FE",
-                "border_radius": 28,
-                "padding-block-start": 24,
-                "padding-block-end": 24,
-                "padding-inline-start": 12,
-                "padding-inline-end": 12
+                "background_color": "#FFFFFF",
+                "border": "solid",
+                "border_width": 3,
+                "border_color": "#111111",
+                "border_radius": 0,
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 16,
+                "padding-inline-end": 16
               },
               "blocks": {
-                "emoji": {
+                "e": {
                   "type": "text",
                   "settings": {
                     "text": "<p style=\"font-size:3rem;line-height:1\">🦎</p>",
                     "type_preset": "rte",
-                    "alignment": "center",
+                    "alignment": "left",
                     "width": "100%",
                     "max_width": "normal"
                   }
                 },
-                "name": {
+                "n": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>Reptiles</strong></p>",
-                    "type_preset": "paragraph",
-                    "alignment": "center",
+                    "text": "<p><strong>REPTILES</strong></p>",
+                    "type_preset": "h5",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#111111"
                   }
                 }
               },
               "block_order": [
-                "emoji",
-                "name"
+                "e",
+                "n"
               ]
             }
           },
@@ -388,16 +410,15 @@
         }
       },
       "block_order": [
-        "title",
+        "t",
         "row"
       ],
       "settings": {
         "content_direction": "column",
-        "horizontal_alignment_flex_direction_column": "center",
-        "gap": 28,
+        "gap": 24,
         "section_width": "page-width",
         "padding-block-start": 56,
-        "padding-block-end": 24
+        "padding-block-end": 56
       }
     },
     "marquee": {
@@ -406,49 +427,53 @@
         "m1": {
           "type": "text",
           "settings": {
-            "text": "Fast delivery",
+            "text": "✱ FAST DELIVERY",
             "type_preset": "custom",
-            "alignment": "center",
+            "alignment": "left",
             "width": "fit-content",
             "max_width": "normal",
-            "font_size": "1.25rem",
-            "wrap": "nowrap"
+            "font_size": "1.5rem",
+            "wrap": "nowrap",
+            "text_color": "#FFD400"
           }
         },
         "m2": {
           "type": "text",
           "settings": {
-            "text": "Trusted food brands",
+            "text": "✱ TRUSTED BRANDS",
             "type_preset": "custom",
-            "alignment": "center",
+            "alignment": "left",
             "width": "fit-content",
             "max_width": "normal",
-            "font_size": "1.25rem",
-            "wrap": "nowrap"
+            "font_size": "1.5rem",
+            "wrap": "nowrap",
+            "text_color": "#FFD400"
           }
         },
         "m3": {
           "type": "text",
           "settings": {
-            "text": "Toys and beds",
+            "text": "✱ TOYS AND BEDS",
             "type_preset": "custom",
-            "alignment": "center",
+            "alignment": "left",
             "width": "fit-content",
             "max_width": "normal",
-            "font_size": "1.25rem",
-            "wrap": "nowrap"
+            "font_size": "1.5rem",
+            "wrap": "nowrap",
+            "text_color": "#FFD400"
           }
         },
         "m4": {
           "type": "text",
           "settings": {
-            "text": "Care for your companion",
+            "text": "✱ CARE FOR YOUR COMPANION",
             "type_preset": "custom",
-            "alignment": "center",
+            "alignment": "left",
             "width": "fit-content",
             "max_width": "normal",
-            "font_size": "1.25rem",
-            "wrap": "nowrap"
+            "font_size": "1.5rem",
+            "wrap": "nowrap",
+            "text_color": "#FFD400"
           }
         }
       },
@@ -459,9 +484,9 @@
         "m4"
       ],
       "settings": {
-        "background_color": "#D3E3FD",
-        "padding-block-start": 14,
-        "padding-block-end": 14
+        "background_color": "#111111",
+        "padding-block-start": 16,
+        "padding-block-end": 16
       }
     },
     "products": {
@@ -658,8 +683,8 @@
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
-            "horizontal_alignment": "center",
-            "gap": 24,
+            "horizontal_alignment": "flex-start",
+            "gap": 12,
             "width": "fill"
           },
           "blocks": {
@@ -667,172 +692,216 @@
               "type": "group",
               "settings": {
                 "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
                 "gap": 8,
-                "width": "fill"
+                "width": "fill",
+                "background_color": "#2F5BFF",
+                "border": "solid",
+                "border_width": 3,
+                "border_color": "#111111",
+                "border_radius": 0,
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
               },
               "blocks": {
-                "icon": {
+                "i": {
                   "type": "icon",
                   "settings": {
                     "icon": "truck",
-                    "width": 36
+                    "width": 40,
+                    "icon_color": "#FFFFFF"
                   }
                 },
-                "title": {
+                "t": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>Delivery</strong></p>",
-                    "type_preset": "paragraph",
-                    "alignment": "center",
+                    "text": "<p><strong>DELIVERY</strong></p>",
+                    "type_preset": "h5",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#FFFFFF"
                   }
                 },
-                "desc": {
+                "d": {
                   "type": "text",
                   "settings": {
                     "text": "<p>We ship orders quickly and carefully.</p>",
                     "type_preset": "rte",
-                    "alignment": "center",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#FFFFFF"
                   }
                 }
               },
               "block_order": [
-                "icon",
-                "title",
-                "desc"
+                "i",
+                "t",
+                "d"
               ]
             },
             "b2": {
               "type": "group",
               "settings": {
                 "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
                 "gap": 8,
-                "width": "fill"
+                "width": "fill",
+                "background_color": "#FFD400",
+                "border": "solid",
+                "border_width": 3,
+                "border_color": "#111111",
+                "border_radius": 0,
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
               },
               "blocks": {
-                "icon": {
+                "i": {
                   "type": "icon",
                   "settings": {
                     "icon": "check_box",
-                    "width": 36
+                    "width": 40,
+                    "icon_color": "#111111"
                   }
                 },
-                "title": {
+                "t": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>Quality</strong></p>",
-                    "type_preset": "paragraph",
-                    "alignment": "center",
+                    "text": "<p><strong>QUALITY</strong></p>",
+                    "type_preset": "h5",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#111111"
                   }
                 },
-                "desc": {
+                "d": {
                   "type": "text",
                   "settings": {
                     "text": "<p>Only trusted makers of pet food and accessories.</p>",
                     "type_preset": "rte",
-                    "alignment": "center",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#111111"
                   }
                 }
               },
               "block_order": [
-                "icon",
-                "title",
-                "desc"
+                "i",
+                "t",
+                "d"
               ]
             },
             "b3": {
               "type": "group",
               "settings": {
                 "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
                 "gap": 8,
-                "width": "fill"
+                "width": "fill",
+                "background_color": "#FFFFFF",
+                "border": "solid",
+                "border_width": 3,
+                "border_color": "#111111",
+                "border_radius": 0,
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
               },
               "blocks": {
-                "icon": {
+                "i": {
                   "type": "icon",
                   "settings": {
                     "icon": "paw_print",
-                    "width": 36
+                    "width": 40,
+                    "icon_color": "#111111"
                   }
                 },
-                "title": {
+                "t": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>Expert advice</strong></p>",
-                    "type_preset": "paragraph",
-                    "alignment": "center",
+                    "text": "<p><strong>ADVICE</strong></p>",
+                    "type_preset": "h5",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#111111"
                   }
                 },
-                "desc": {
+                "d": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>We help you choose the right food and gear for your pet.</p>",
+                    "text": "<p>We help you choose the right food and gear.</p>",
                     "type_preset": "rte",
-                    "alignment": "center",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#111111"
                   }
                 }
               },
               "block_order": [
-                "icon",
-                "title",
-                "desc"
+                "i",
+                "t",
+                "d"
               ]
             },
             "b4": {
               "type": "group",
               "settings": {
                 "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "center",
                 "gap": 8,
-                "width": "fill"
+                "width": "fill",
+                "background_color": "#00C46A",
+                "border": "solid",
+                "border_width": 3,
+                "border_color": "#111111",
+                "border_radius": 0,
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
               },
               "blocks": {
-                "icon": {
+                "i": {
                   "type": "icon",
                   "settings": {
                     "icon": "return",
-                    "width": 36
+                    "width": 40,
+                    "icon_color": "#111111"
                   }
                 },
-                "title": {
+                "t": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>Easy returns</strong></p>",
-                    "type_preset": "paragraph",
-                    "alignment": "center",
+                    "text": "<p><strong>RETURNS</strong></p>",
+                    "type_preset": "h5",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#111111"
                   }
                 },
-                "desc": {
+                "d": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>If something is not right, we will sort it out.</p>",
+                    "text": "<p>If something is not right, we sort it out.</p>",
                     "type_preset": "rte",
-                    "alignment": "center",
+                    "alignment": "left",
                     "width": "100%",
-                    "max_width": "normal"
+                    "max_width": "normal",
+                    "text_color": "#111111"
                   }
                 }
               },
               "block_order": [
-                "icon",
-                "title",
-                "desc"
+                "i",
+                "t",
+                "d"
               ]
             }
           },
@@ -851,7 +920,7 @@
         "content_direction": "column",
         "section_width": "page-width",
         "padding-block-start": 40,
-        "padding-block-end": 56
+        "padding-block-end": 40
       }
     },
     "promo": {
@@ -860,9 +929,9 @@
         "tag": {
           "type": "text",
           "settings": {
-            "text": "<p>Weekly deals</p>",
+            "text": "<p>WEEKLY DEALS</p>",
             "type_preset": "h6",
-            "alignment": "center",
+            "alignment": "left",
             "width": "fit-content",
             "max_width": "normal",
             "text_color": "#FFFFFF"
@@ -871,9 +940,9 @@
         "title": {
           "type": "text",
           "settings": {
-            "text": "<h2>Great offers on pet food and accessories</h2>",
+            "text": "<h2>BIG SAVINGS ON FOOD AND GEAR</h2>",
             "type_preset": "h2",
-            "alignment": "center",
+            "alignment": "left",
             "width": "fit-content",
             "max_width": "narrow",
             "text_color": "#FFFFFF"
@@ -882,12 +951,12 @@
         "btn": {
           "type": "button",
           "settings": {
-            "label": "View deals",
+            "label": "VIEW DEALS",
             "link": "shopify://collections/sale",
             "style_class": "button-custom",
-            "custom_button_background": "#FFFFFF",
-            "custom_button_text": "#0B57D0",
-            "custom_button_border": "#FFFFFF"
+            "custom_button_background": "#FFD400",
+            "custom_button_text": "#111111",
+            "custom_button_border": "#111111"
           }
         }
       },
@@ -898,25 +967,27 @@
       ],
       "settings": {
         "content_direction": "column",
-        "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "center",
+        "horizontal_alignment_flex_direction_column": "flex-start",
         "gap": 16,
         "section_width": "page-width",
-        "background_color": "#0B57D0",
-        "border_radius": 28,
-        "padding-block-start": 56,
-        "padding-block-end": 56
+        "background_color": "#FF3B30",
+        "border": "solid",
+        "border_width": 4,
+        "border_color": "#111111",
+        "border_radius": 0,
+        "padding-block-start": 48,
+        "padding-block-end": 48
       }
     },
     "faq": {
       "type": "section",
       "blocks": {
-        "title": {
+        "t": {
           "type": "text",
           "settings": {
             "text": "<h2>FAQ</h2>",
             "type_preset": "h3",
-            "alignment": "center",
+            "alignment": "left",
             "width": "100%",
             "max_width": "normal"
           }
@@ -938,7 +1009,7 @@
                 "t": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Consider your pet’s species, age, size and health needs. If you are unsure, contact us and we will help.</p>",
+                    "text": "<p>Consider species, age, size and health needs. If unsure, contact us and we will help.</p>",
                     "type_preset": "rte",
                     "alignment": "left",
                     "width": "100%",
@@ -1001,12 +1072,11 @@
         }
       },
       "block_order": [
-        "title",
+        "t",
         "acc"
       ],
       "settings": {
         "content_direction": "column",
-        "horizontal_alignment_flex_direction_column": "center",
         "gap": 24,
         "section_width": "page-width",
         "padding-block-start": 64,

@@ -30,3 +30,37 @@
     display: none !important;
   }
 }
+
+/* ---------- Brutalist / industrial look ---------- */
+:root:root {
+  --font-heading--family: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  --font-accent--family: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  --font-subheading--family: 'IBM Plex Mono', 'Courier New', monospace;
+  --font-body--family: 'IBM Plex Mono', 'Courier New', monospace;
+}
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  overflow-wrap: break-word;
+}
+
+.button,
+.button-secondary {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  box-shadow: 4px 4px 0 #111111;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.button:hover,
+.button-secondary:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #111111;
+}
+
+.button:active,
+.button-secondary:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0 0 0 #111111;
+}
