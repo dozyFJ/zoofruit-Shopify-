@@ -1,0 +1,11 @@
+{%- if template.name == 'product' and product -%}
+  <script type="application/json" id="zf-product">
+    {
+      "handle": {{ product.handle | json }},
+      "title": {{ product.title | json }},
+      "url": {{ product.url | json }},
+      "image": {{ product.featured_image | image_url: width: 400 | json }},
+      "price": {{ product.selected_or_first_available_variant.price | money | json }}
+    }
+  </script>
+{%- endif -%}

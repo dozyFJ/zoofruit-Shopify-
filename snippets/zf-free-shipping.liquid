@@ -1,0 +1,24 @@
+{%- doc -%}
+  Free shipping progress bar for the cart drawer and cart page.
+  Change zf_free_shipping_threshold to your amount, in the store currency (for example 1500).
+{%- enddoc -%}
+{%- liquid
+  assign zf_free_shipping_threshold = 1500
+  assign zf_threshold_minor = zf_free_shipping_threshold | times: 100
+  assign zf_remaining = zf_threshold_minor | minus: cart.total_price
+  assign zf_percent = cart.total_price | times: 100 | divided_by: zf_threshold_minor | at_most: 100
+-%}
+{%- unless cart.empty? -%}
+  <div class="zf-ship" role="status">
+    <p class="zf-ship__text">
+      {%- if zf_remaining > 0 -%}
+        Add <strong>{{ zf_remaining | money }}</strong> more for free shipping
+      {%- else -%}
+        <strong>You have free shipping!</strong>
+      {%- endif -%}
+    </p>
+    <div class="zf-ship__track">
+      <div class="zf-ship__fill{% if zf_remaining <= 0 %} zf-ship__fill--done{% endif %}" style="width: {{ zf_percent }}%"></div>
+    </div>
+  </div>
+{%- endunless -%}

@@ -27,6 +27,8 @@
     >
     {{ 'zoofruit.css' | asset_url | stylesheet_tag }}
     <script src="{{ 'zoofruit-nav.js' | asset_url }}" defer></script>
+    <script src="{{ 'zoofruit-extras.js' | asset_url }}" defer></script>
+    {%- render 'zf-product-data' -%}
     {%- render 'card-hover-effect-styles' -%}
     {%- render 'scripts' -%}
     {%- render 'theme-styles-variables' -%}
