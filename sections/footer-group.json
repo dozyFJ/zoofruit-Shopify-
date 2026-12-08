@@ -39,9 +39,9 @@
             "overlay_style": "solid",
             "gradient_direction": "to top",
             "border": "solid",
-            "border_width": 4,
+            "border_width": 1,
             "border_opacity": 100,
-            "border_radius": 0,
+            "border_radius": 28,
             "link": "",
             "open_in_new_tab": false,
             "placeholder": "",
@@ -49,8 +49,8 @@
             "padding-block-end": 32,
             "padding-inline-start": 32,
             "padding-inline-end": 32,
-            "background_color": "#FFD400",
-            "border_color": "#111111"
+            "background_color": "#FFFFFF99",
+            "border_color": "#FFFFFFCC"
           },
           "blocks": {
             "group_icon": {
@@ -80,7 +80,7 @@
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
-                "border_radius": 0,
+                "border_radius": 100,
                 "link": "",
                 "open_in_new_tab": false,
                 "placeholder": "",
@@ -88,7 +88,7 @@
                 "padding-block-end": 24,
                 "padding-inline-start": 24,
                 "padding-inline-end": 24,
-                "background_color": "#111111"
+                "background_color": "#D3E3FD"
               },
               "blocks": {
                 "icon_mail": {
@@ -96,7 +96,7 @@
                   "settings": {
                     "icon": "chat_bubble",
                     "width": 48,
-                    "icon_color": "#FFD400"
+                    "icon_color": "#1A73E8"
                   },
                   "blocks": {}
                 }
@@ -146,7 +146,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h2>JOIN THE ZOOFRUIT LIST</h2>",
+                    "text": "<h2>Join the Zoofruit list</h2>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
@@ -164,7 +164,7 @@
                     "padding-block-end": 0,
                     "padding-inline-start": 0,
                     "padding-inline-end": 0,
-                    "text_color": "#111111"
+                    "text_color": "#1B1B1F"
                   },
                   "blocks": {}
                 },
@@ -190,7 +190,7 @@
                     "padding-block-end": 0,
                     "padding-inline-start": 0,
                     "padding-inline-end": 0,
-                    "text_color": "#111111"
+                    "text_color": "#1B1B1F"
                   },
                   "blocks": {}
                 },
@@ -204,15 +204,15 @@
                     "heading_preset": "h3",
                     "border_style": "all",
                     "input_style": "custom",
-                    "border_width": 3,
-                    "border_radius": 0,
+                    "border_width": 1,
+                    "border_radius": 100,
                     "input_background_color": "#FFFFFF",
-                    "input_border_color": "#111111",
+                    "input_border_color": "#C4C7D0",
                     "input_type_preset": "paragraph",
                     "style_class": "button-custom",
-                    "custom_button_background": "#111111",
-                    "custom_button_text": "#FFD400",
-                    "custom_button_border": "#111111",
+                    "custom_button_background": "#1A73E8",
+                    "custom_button_text": "#FFFFFF",
+                    "custom_button_border": "#1A73E8",
                     "display_type": "text",
                     "label": "Sign up",
                     "integrated_button": false,
@@ -221,7 +221,7 @@
                     "padding-block-end": 0,
                     "padding-inline-start": 0,
                     "padding-inline-end": 0,
-                    "input_text_color": "#111111"
+                    "input_text_color": "#1B1B1F"
                   },
                   "blocks": {}
                 }
