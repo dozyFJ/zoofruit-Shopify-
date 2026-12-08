@@ -434,7 +434,7 @@
             "max_width": "normal",
             "font_size": "1.5rem",
             "wrap": "nowrap",
-            "text_color": "#FFD400"
+            "text_color": "#111111"
           }
         },
         "m2": {
@@ -447,7 +447,7 @@
             "max_width": "normal",
             "font_size": "1.5rem",
             "wrap": "nowrap",
-            "text_color": "#FFD400"
+            "text_color": "#111111"
           }
         },
         "m3": {
@@ -460,7 +460,7 @@
             "max_width": "normal",
             "font_size": "1.5rem",
             "wrap": "nowrap",
-            "text_color": "#FFD400"
+            "text_color": "#111111"
           }
         },
         "m4": {
@@ -473,7 +473,7 @@
             "max_width": "normal",
             "font_size": "1.5rem",
             "wrap": "nowrap",
-            "text_color": "#FFD400"
+            "text_color": "#111111"
           }
         }
       },
@@ -484,7 +484,7 @@
         "m4"
       ],
       "settings": {
-        "background_color": "#111111",
+        "background_color": "#FFFFFF",
         "padding-block-start": 16,
         "padding-block-end": 16
       }

@@ -77,9 +77,9 @@
     "palette_input_border": "{{ settings.color_palette.color3 }}",
     "palette_variant_border": "{{ settings.color_palette.color3 }}",
     "color_palette": {
-      "background": "#E8E6E1",
+      "background": "#F7F6F2",
       "foreground": "#111111",
-      "color1": "#1C1C1C",
+      "color1": "#ECEAE3",
       "color2": "#FFD400",
       "color3": "#111111"
     },
