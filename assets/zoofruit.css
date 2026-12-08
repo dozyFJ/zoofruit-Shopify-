@@ -1,0 +1,32 @@
+/* Zoofruit: separate PC and mobile visibility.
+   Breakpoint matches Horizon: mobile = up to 749px, desktop = 750px and up.
+   Usage: add the class to any HTML element, e.g. in a Custom Liquid block:
+     <div class="zf-mobile-only">Only on phones</div>
+     <div class="zf-desktop-only">Only on PC and tablets</div>
+   Also available: zf-tablet-up (990px+), zf-below-tablet (up to 989px). */
+
+@media screen and (min-width: 750px) {
+  .zf-mobile-only,
+  [data-zf="mobile"] {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .zf-desktop-only,
+  [data-zf="desktop"] {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 989px) {
+  .zf-tablet-up {
+    display: none !important;
+  }
+}
+
+@media screen and (min-width: 990px) {
+  .zf-below-tablet {
+    display: none !important;
+  }
+}
