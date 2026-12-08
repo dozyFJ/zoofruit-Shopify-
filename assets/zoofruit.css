@@ -306,7 +306,7 @@ dialog.theme-drawer__dialog {
     text-decoration: none;
     -webkit-tap-highlight-color: transparent;
   }
-  .zf-dock__item svg { width: 24px; height: 24px; fill: currentColor; }
+  .zf-dock__item svg { display: block; width: 24px; height: 24px; fill: currentColor !important; stroke: none !important; }
   .zf-dock__item.is-active { background: var(--zf-tonal); color: var(--zf-blue-deep); }
   .zf-dock__icon { position: relative; display: inline-flex; }
   .zf-dock__count {
@@ -331,3 +331,14 @@ dialog.theme-drawer__dialog {
   body:has(.menu-drawer-container[open]) .zf-dock,
   body:has(dialog[open]) .zf-dock { display: none; }
 }
+
+/* Header sits on a light glass surface: keep its icons and text dark */
+header-component,
+header-component a,
+header-component button,
+header-component summary,
+header-component .header__icon,
+header-component .header-actions__action {
+  color: #1B1B1F !important;
+}
+header-component svg { color: inherit; }

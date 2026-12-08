@@ -101,8 +101,7 @@
       home: path === root,
       sale: /\/collections\/sale$/.test(path),
       search: /\/search$/.test(path),
-      catalog: /\/collections(\/all)?$/.test(path),
-      cart: /\/cart$/.test(path)
+      catalog: /\/collections(\/all)?$/.test(path)
     };
     Object.keys(map).forEach(function (k) {
       var el = dock.querySelector('[data-zf-dock="' + k + '"]');
