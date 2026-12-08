@@ -90,7 +90,59 @@
     update();
   }
 
+  /* ---------- Floating bottom dock (mobile) ---------- */
+  function setupDock() {
+    var dock = document.querySelector('.zf-dock');
+    if (!dock) return;
+
+    var path = location.pathname.replace(/\/+$/, '') || '/';
+    var root = (dock.querySelector('[data-zf-dock="home"]').getAttribute('href') || '/').replace(/\/+$/, '') || '/';
+    var map = {
+      home: path === root,
+      sale: /\/collections\/sale$/.test(path),
+      search: /\/search$/.test(path),
+      catalog: /\/collections(\/all)?$/.test(path),
+      cart: /\/cart$/.test(path)
+    };
+    Object.keys(map).forEach(function (k) {
+      var el = dock.querySelector('[data-zf-dock="' + k + '"]');
+      if (el && map[k]) el.classList.add('is-active');
+    });
+
+    dock.addEventListener('click', function (e) {
+      var item = e.target.closest ? e.target.closest('[data-zf-dock]') : null;
+      if (!item) return;
+      var kind = item.getAttribute('data-zf-dock');
+      if (kind === 'search') {
+        var modal = document.getElementById('search-modal');
+        if (modal && typeof modal.showDialog === 'function') { e.preventDefault(); modal.showDialog(); }
+      } else if (kind === 'catalog') {
+        var summary = document.querySelector('#Details-menu-drawer-container > summary');
+        if (summary) { e.preventDefault(); summary.click(); }
+      } else if (kind === 'cart') {
+        var icon = document.querySelector('cart-icon');
+        var trigger = icon && icon.closest ? icon.closest('a, button') : null;
+        if (trigger) { e.preventDefault(); trigger.click(); }
+      }
+    });
+
+    var countEl = dock.querySelector('.zf-dock__count');
+    function syncCount() {
+      var bubble = document.querySelector('cart-icon .cart-bubble__text, cart-icon .cart-bubble__text-count');
+      if (!bubble || !countEl) return;
+      var n = parseInt((bubble.textContent || '').replace(/\D/g, ''), 10) || 0;
+      countEl.textContent = n > 99 ? '99+' : String(n);
+      countEl.hidden = n === 0;
+    }
+    var icon = document.querySelector('cart-icon');
+    if (icon && window.MutationObserver) {
+      new MutationObserver(syncCount).observe(icon, { childList: true, subtree: true, characterData: true });
+    }
+    syncCount();
+  }
+
   function init() {
+    setupDock();
     var p = currentProduct();
     if (p) saveCurrent(p);
     renderRecent(p);

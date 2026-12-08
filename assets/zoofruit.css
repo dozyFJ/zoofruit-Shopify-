@@ -267,3 +267,67 @@ dialog.theme-drawer__dialog {
     cursor: pointer;
   }
 }
+
+/* ---------- Floating bottom dock (mobile only) ---------- */
+.zf-dock { display: none; }
+@media screen and (max-width: 749px) {
+  .zf-dock {
+    display: flex;
+    position: fixed;
+    left: 50%;
+    bottom: calc(10px + env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    width: calc(100% - 24px);
+    max-width: 440px;
+    z-index: 15;
+    justify-content: space-around;
+    align-items: center;
+    padding: 6px;
+    border: 1px solid var(--zf-glass-border);
+    border-radius: 28px;
+    background: var(--zf-glass-strong);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+    backdrop-filter: blur(22px) saturate(180%);
+    box-shadow: 0 10px 34px rgba(26, 115, 232, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  }
+  .zf-dock__item {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 8px 4px;
+    border-radius: 22px;
+    color: #44474e;
+    font-family: var(--font-body--family);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    line-height: 1.1;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .zf-dock__item svg { width: 24px; height: 24px; fill: currentColor; }
+  .zf-dock__item.is-active { background: var(--zf-tonal); color: var(--zf-blue-deep); }
+  .zf-dock__icon { position: relative; display: inline-flex; }
+  .zf-dock__count {
+    position: absolute;
+    top: -6px;
+    right: -9px;
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    box-sizing: border-box;
+    border-radius: 999px;
+    background: #d93025;
+    color: #ffffff;
+    font-size: 0.625rem;
+    font-weight: 700;
+    line-height: 16px;
+    text-align: center;
+  }
+  .zf-dock__count[hidden] { display: none; }
+  body { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+  .zf-sticky-atc { bottom: calc(90px + env(safe-area-inset-bottom)); }
+  body:has(.menu-drawer-container[open]) .zf-dock,
+  body:has(dialog[open]) .zf-dock { display: none; }
+}
