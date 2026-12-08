@@ -42,9 +42,9 @@
     "type_size_h6": "12",
     "type_line_height_h6": "display-loose",
     "page_width": "narrow",
-    "page_transition_enabled": false,
-    "transition_to_main_product": false,
-    "card_hover_effect": "none",
+    "page_transition_enabled": true,
+    "transition_to_main_product": true,
+    "card_hover_effect": "lift",
     "badge_position": "top-right",
     "badge_corner_radius": 0,
     "badge_text_transform": "none",
@@ -54,7 +54,7 @@
     "button_border_radius_secondary": 0,
     "cart_type": "drawer",
     "cart_price_font": "subheading",
-    "show_cart_note": false,
+    "show_cart_note": true,
     "show_add_discount_code": true,
     "icon_stroke": "default",
     "input_border_width": 3,
@@ -93,7 +93,15 @@
     "badge_sale_text_color": "#FFFFFF",
     "palette_selected_variant_background": "#111111",
     "palette_selected_variant_text": "#FFD400",
-    "palette_selected_variant_border": "#111111"
+    "palette_selected_variant_border": "#111111",
+    "add_to_cart_animation": true,
+    "quick_add": true,
+    "mobile_quick_add": true,
+    "show_second_image_on_hover": true,
+    "product_card_carousel": true,
+    "auto_open_cart_drawer": true,
+    "show_installments": true,
+    "show_accelerated_checkout_buttons": true
   },
   "presets": {
     "Default": {
