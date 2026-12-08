@@ -17,7 +17,7 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "🐾 Everything for your pet: food, toys, accessories",
+            "text": "Everything for your pet: food, toys, accessories",
             "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "0.75rem",
